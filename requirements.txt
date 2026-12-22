@@ -1,5 +1,5 @@
 decorator==3.4.0
-docutils==0.12
+docutils==0.23.1
 robotframework==2.8.5
 robotframework-selenium2library==1.5.0
 selenium==2.42.1
